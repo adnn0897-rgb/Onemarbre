@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Marbre | Marbre &amp; Pierres Naturelles à Meknès</title>
+<meta name="description" content="One Marbre, fournisseur de marbre, granit et pierres naturelles à Meknès. Devis sur demande et livraison possible. Contactez-nous par téléphone ou WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 2 46 24 24 46 2 24Z' fill='%23141414' stroke='%23C5A059' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{gold:'#C5A059',gold2:'#B08D44',ink:'#141414',alb:'#FAF9F6',txt:'#1F2937'},fontFamily:{serif:['"Cormorant Garamond"','Georgia','serif'],sans:['"Plus Jakarta Sans"','system-ui','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}
+body{background:#FAF9F6;color:#1F2937;overflow-x:hidden}
+section{scroll-margin-top:72px}
+:focus-visible{outline:2px solid #C5A059;outline-offset:3px}
+.track{will-change:transform}
+.card-img img{transition:transform .7s}
+.card:hover .card-img img{transform:scale(1.05)}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fade{animation:fade .45s ease both}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{animation:none}.card-img img{transition:none}}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 48 48">
+    <path d="M24 2 46 24 24 46 2 24Z" fill="none" stroke="#C5A059" stroke-width="1.6"/>
+    <path d="M24 8 40 24 24 40 8 24Z" fill="none" stroke="#C5A059" stroke-width=".6" opacity=".55"/>
+    <path d="M12 33 21 21 27 28 36 15" fill="none" stroke="#C5A059" stroke-width=".7" opacity=".5"/>
+    <text x="24" y="27.2" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="9.5" font-weight="700" letter-spacing=".6" fill="#C5A059">ONE</text>
+  </symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm0 1.8a8.2 8.2 0 11-4.2 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.200 8.200 0 0112 3.800zM8.800 7.500c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.400s1 2.800 1.200 3c.1.2 2 3.100 4.900 4.300 2.400 1 2.900.8 3.400.7.500-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400l-.5-.3-1.700-.8c-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-.9-.4-2-1-3-2.500-.2-.3.2-.3.6-1.100.1-.1 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4z"/></symbol>
+</svg>
+
+<!-- NAVBAR -->
+<header class="fixed top-0 inset-x-0 z-50 bg-alb/75 backdrop-blur-xl border-b border-black/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="#accueil" class="flex items-center gap-3 shrink-0" aria-label="One Marbre, accueil">
+      <svg class="w-10 h-10"><use href="#logo"/></svg>
+      <span class="leading-none">
+        <span class="block font-serif text-xl font-bold tracking-[.14em] text-ink">ONE MARBRE</span>
+        <span class="hidden sm:block text-[10px] text-txt/70 mt-1">Marbre &amp; Pierres Naturelles • Meknès</span>
+      </span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-medium">
+      <a class="hover:text-gold2" href="#accueil">Accueil</a>
+      <a class="hover:text-gold2" href="#savoir-faire">Savoir-Faire</a>
+      <a class="hover:text-gold2" href="#catalogue">Catalogue</a>
+      <a class="hover:text-gold2" href="#realisations">Réalisations</a>
+      <a class="hover:text-gold2" href="#contact">Localisation &amp; Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a data-wa="Bonjour One Marbre, je souhaite obtenir un devis." class="bg-gold hover:bg-gold2 text-ink text-sm font-semibold px-4 py-2.5 transition-colors flex items-center gap-2"><svg class="w-4 h-4"><use href="#wa"/></svg>Devis WhatsApp</a>
+      <button id="burger" class="lg:hidden w-10 h-10 grid place-items-center" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <nav id="menu" class="hidden lg:hidden border-t border-black/5 bg-alb px-6 py-4 grid gap-4 text-sm font-medium">
+    <a href="#accueil">Accueil</a><a href="#savoir-faire">Savoir-Faire</a><a href="#catalogue">Catalogue</a><a href="#realisations">Réalisations</a><a href="#contact">Localisation &amp; Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="accueil" class="relative min-h-screen bg-ink text-white flex flex-col overflow-hidden">
+  <img src="" data-u="1600607687939-ce8a6c25118c" data-w="1800" alt="Intérieur contemporain sublimé par le marbre" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high" onerror="this.remove()">
+  <div class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/65 to-ink/30"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/50"></div>
+  <div class="relative flex-1 flex items-center max-w-7xl mx-auto w-full px-4 sm:px-6 pt-28 pb-12">
+    <div class="max-w-3xl">
+      <span class="inline-block border border-gold/70 text-gold text-xs sm:text-sm px-4 py-1.5 backdrop-blur-sm bg-black/20">Marbre &amp; Pierres Naturelles à Meknès • Devis &amp; Livraison</span>
+      <h1 class="font-serif font-semibold text-4xl sm:text-6xl lg:text-7xl leading-[1.05] mt-6">La Noblesse du Marbre &amp; des Pierres Naturelles, Sélectionnée avec Exigence.</h1>
+      <p class="mt-6 text-base sm:text-lg text-white/80 max-w-2xl leading-relaxed">Marbre, granit et pierres naturelles pour villas, cuisines, escaliers et projets professionnels : devis sur demande et possibilité de livraison à Meknès.</p>
+      <div class="mt-9 flex flex-col sm:flex-row gap-3">
+        <a href="#catalogue" class="bg-gold hover:bg-gold2 text-ink font-semibold px-7 py-4 text-center transition-colors">Explorer le Catalogue</a>
+        <a data-wa="Bonjour One Marbre, je souhaite obtenir un devis pour mon projet." class="border border-white/50 hover:border-gold hover:text-gold font-semibold px-7 py-4 text-center transition-colors">Demander un Devis</a>
+      </div>
+    </div>
+  </div>
+  <div class="relative border-t border-white/15 bg-black/40 backdrop-blur-md">
+    <ul class="max-w-7xl mx-auto px-4 sm:px-6 py-5 grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-3 text-xs sm:text-sm text-white/85">
+      <li class="flex gap-2"><span class="text-gold">◆</span>Marbre Importé &amp; Local</li>
+      <li class="flex gap-2"><span class="text-gold">◆</span>Devis sur Demande</li>
+      <li class="flex gap-2"><span class="text-gold">◆</span>Livraison Possible</li>
+      <li class="flex gap-2"><span class="text-gold">★</span>Note 4,0 ★ sur Google</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="savoir-faire" class="py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <div class="w-12 h-px bg-gold mb-6"></div>
+      <h2 class="font-serif font-semibold text-4xl sm:text-5xl text-ink leading-tight">Nos Domaines d’Expertise</h2>
+      <p class="mt-4 text-txt/75 leading-relaxed">Marbre, granit et pierres naturelles pour chaque pièce de la maison et chaque projet professionnel, à Meknès.</p>
+    </div>
+    <div id="expertise" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </div>
+</section>
+
+<!-- CATALOGUE -->
+<section id="catalogue" class="py-20 sm:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <div class="w-12 h-px bg-gold mb-6"></div>
+      <h2 class="font-serif font-semibold text-4xl sm:text-5xl text-ink leading-tight">Catalogue des Pierres Naturelles</h2>
+      <p class="mt-4 text-txt/75 leading-relaxed">Tous nos matériaux sont proposés sur devis, selon les dimensions, la finition et la quantité de votre projet.</p>
+    </div>
+    <div id="tabs" class="mt-10 flex flex-wrap gap-2" role="tablist"></div>
+    <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+  </div>
+</section>
+
+<!-- REALISATIONS -->
+<section id="realisations" class="py-20 sm:py-28 bg-ink text-white min-h-[300px] overflow-x-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-end justify-between gap-6">
+    <div class="max-w-2xl">
+      <div class="w-12 h-px bg-gold mb-6"></div>
+      <h2 class="font-serif font-semibold text-4xl sm:text-5xl leading-tight">Nos Réalisations &amp; Savoir-Faire en Images</h2>
+      <p class="mt-4 text-white/70 leading-relaxed">Cuisines, escaliers, salles de bain et salons : un aperçu de notre travail du marbre.</p>
+    </div>
+    <div class="hidden sm:flex gap-2 shrink-0">
+      <button id="prev" aria-label="Précédent" class="w-12 h-12 border border-white/30 hover:border-gold hover:text-gold text-xl">‹</button>
+      <button id="next" aria-label="Suivant" class="w-12 h-12 border border-white/30 hover:border-gold hover:text-gold text-xl">›</button>
+    </div>
+  </div>
+  <div id="marquee" class="mt-12 w-full overflow-x-hidden min-h-[300px]">
+    <div id="track" class="track flex gap-4 w-max"></div>
+  </div>
+  <div class="sm:hidden flex justify-center gap-3 mt-6">
+    <button id="prev2" aria-label="Précédent" class="w-12 h-12 border border-white/30 text-xl">‹</button>
+    <button id="next2" aria-label="Suivant" class="w-12 h-12 border border-white/30 text-xl">›</button>
+  </div>
+</section>
+
+<!-- POURQUOI -->
+<section class="py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <div class="w-12 h-px bg-gold mb-6"></div>
+      <h2 class="font-serif font-semibold text-4xl sm:text-5xl text-ink leading-tight">Pourquoi Choisir One Marbre ?</h2>
+    </div>
+    <div id="why" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 sm:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12">
+    <div>
+      <div class="w-12 h-px bg-gold mb-6"></div>
+      <h2 class="font-serif font-semibold text-4xl sm:text-5xl text-ink leading-tight">Localisation &amp; Contact</h2>
+      <p class="mt-4 text-txt/75 leading-relaxed max-w-lg">Appelez-nous ou écrivez-nous directement pour obtenir un devis ou organiser une livraison.</p>
+      <dl class="mt-8 divide-y divide-black/10 border-y border-black/10 text-sm">
+        <div class="py-4 grid sm:grid-cols-[150px_1fr] gap-1"><dt class="font-semibold text-ink">Adresse</dt><dd>66 Rocade S, Meknès, Maroc<br><span class="text-txt/60">Plus Code : VF6C+52 Meknès</span></dd></div>
+        <div class="py-4 grid sm:grid-cols-[150px_1fr] gap-1"><dt class="font-semibold text-ink">Téléphone fixe</dt><dd>05 32 02 18 59 <span class="text-txt/60">(+212 5 32 02 18 59)</span></dd></div>
+        <div class="py-4 grid sm:grid-cols-[150px_1fr] gap-1"><dt class="font-semibold text-ink">WhatsApp</dt><dd>06 61 65 46 72 <span class="text-txt/60">(+212 6 61 65 46 72)</span></dd></div>
+        <div class="py-4 grid sm:grid-cols-[150px_1fr] gap-1"><dt class="font-semibold text-ink">Évaluation</dt><dd><span class="text-gold2">★★★★☆</span> 4,0 ★ sur Google (4 avis)</dd></div>
+        <div class="py-4 grid sm:grid-cols-[150px_1fr] gap-1"><dt class="font-semibold text-ink">Horaires</dt><dd class="max-w-xs"><div class="flex justify-between gap-6"><span>Lundi – Samedi</span><span>09:00 – 18:00</span></div><div class="flex justify-between gap-6 text-txt/60"><span>Dimanche</span><span>Fermé</span></div></dd></div>
+      </dl>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a data-wa="Bonjour One Marbre, je souhaite obtenir un devis." class="bg-gold hover:bg-gold2 text-ink font-semibold px-7 py-4 text-center transition-colors flex items-center justify-center gap-2"><svg class="w-5 h-5"><use href="#wa"/></svg>WhatsApp : 06 61 65 46 72</a>
+        <a href="tel:0532021859" class="border border-ink hover:bg-ink hover:text-white font-semibold px-7 py-4 text-center transition-colors">Appeler : 05 32 02 18 59</a>
+      </div>
+    </div>
+    <div>
+      <div class="border border-black/10 bg-alb">
+        <iframe title="Carte : One Marbre, 66 Rocade S, Meknès" src="https://maps.google.com/maps?q=66%20Rocade%20S%2C%20Mekn%C3%A8s%2C%20Maroc&z=16&output=embed" class="w-full h-[320px] sm:h-[420px]" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=VF6C%2B52%20Mekn%C3%A8s" target="_blank" rel="noopener" class="mt-4 block border border-gold text-ink hover:bg-gold font-semibold px-7 py-4 text-center transition-colors">Ouvrir l’itinéraire dans Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white/75 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-10 text-sm">
+    <div>
+      <div class="flex items-center gap-3"><svg class="w-12 h-12"><use href="#logo"/></svg><span class="font-serif text-2xl font-bold tracking-[.14em] text-white">ONE MARBRE</span></div>
+      <p class="mt-4 leading-relaxed max-w-xs">Fournisseur de marbre et de pierres naturelles à Meknès, avec devis sur demande et livraison.</p>
+    </div>
+    <div>
+      <h3 class="font-serif text-xl text-gold mb-3">Spécialités</h3>
+      <ul class="space-y-1.5"><li>Plans de travail &amp; cuisines</li><li>Escaliers &amp; revêtements de sol</li><li>Salles de bain &amp; vasques</li><li>Cheminées, tables &amp; seuils</li></ul>
+    </div>
+    <div>
+      <h3 class="font-serif text-xl text-gold mb-3">Adresse</h3>
+      <p>66 Rocade S, Meknès, Maroc</p>
+      <p class="mt-2">Horaires :<br>Lundi – Samedi : 09:00 – 18:00<br>Dimanche : Fermé</p>
+      <p class="mt-2">Appel : <a href="tel:0532021859" class="hover:text-gold">05 32 02 18 59</a><br>WhatsApp : <a data-wa="Bonjour One Marbre, je souhaite obtenir un devis." class="hover:text-gold">06 61 65 46 72</a><br>4,0 ★ sur Google (4 avis)</p>
+    </div>
+  </div>
+  <p class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-white/10 text-xs text-white/50">© <span id="yr">2026</span> One Marbre. Tous droits réservés.</p>
+</footer>
+
+<a data-wa="Bonjour One Marbre, je souhaite obtenir un devis." class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl hover:scale-105 transition-transform" aria-label="Écrire à One Marbre sur WhatsApp"><svg class="w-8 h-8"><use href="#wa"/></svg></a>
+
+<script>
+const PHONE='212661654672'; // Numéro WhatsApp mobile (format international, sans +)
+const WA=m=>`https://wa.me/${PHONE}?text=${encodeURIComponent(m)}`;
+const U=(id,w=900)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`;
+const M=(b,v)=>`background:radial-gradient(circle at 25% 15%,rgba(255,255,255,.28),transparent 55%),linear-gradient(118deg,transparent 38%,${v} 39%,transparent 41%),linear-gradient(62deg,transparent 60%,${v}99 60.6%,transparent 62%),${b}`;
+const IMG=(id,alt,w)=>`<img src="${U(id,w)}" alt="${alt}" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">`;
+
+// Hero
+const hero=document.querySelector('[data-u]');hero.src=U(hero.dataset.u,hero.dataset.w);
+
+// Expertise
+const EXP=[
+['Plans de Travail & Cuisines','Marbre et granit résistants, îlots centraux et crédences sur-mesure.','1484154218962-a197022b5858','#EDEBE6','#A9ADB3'],
+['Escaliers & Revêtements de Sol','Marches, contremarches, dallages grand format et finitions polies ou adoucies.','1600566752355-35792bedcfea','#E4D3B3','#C9B68F'],
+['Salles de Bain & Vasques','Habillage mural, receveurs de douche et plans vasques en pierre naturelle.','1584622650111-993a426fbf0a','#161616','#E8E6E1'],
+['Décoration & Pièces Sur-Mesure','Cheminées, tables en marbre, seuils et habillages architecturaux.','1505691938895-1758d7feb511','#4A3426','#D8C3A5']];
+document.getElementById('expertise').innerHTML=EXP.map(([t,d,i,b,v])=>`
+<article class="card group bg-white border border-black/10 hover:border-gold transition-colors">
+  <div class="card-img relative h-52 overflow-hidden" style="${M(b,v)}">${IMG(i,t,700)}</div>
+  <div class="p-6"><h3 class="font-serif text-2xl font-semibold text-ink leading-snug">${t}</h3><p class="mt-3 text-sm text-txt/75 leading-relaxed">${d}</p></div>
+</article>`).join('');
+
+// Catalogue
+const TABS=[['all','Tout'],['clair','Marbre Blanc & Clair'],['noir','Marbre Noir & Veiné'],['granit','Granit & Pierres']];
+const CAT={clair:'Marbre blanc & clair',noir:'Marbre noir & veiné',granit:'Granit & pierres'};
+const P=[
+['Marbre Blanc Carrara','clair','Fond blanc aux veines grises délicates. Poli ou adouci, idéal pour plans de travail, vasques et dallages.','#EDEBE6','#A9ADB3','1556911220-bff31c812dba'],
+['Marbre Calacatta Gold','clair','Blanc lumineux traversé de veines dorées. Finition polie pour îlots, crédences et habillages signature.','#F3EFE6','#C5A059','1600607687939-ce8a6c25118c'],
+['Marbre Crema Marfil','clair','Beige crème chaleureux au grain régulier. Poli ou adouci pour sols, escaliers et salons.','#E4D3B3','#C9B68F','1618221195710-dd6b41faaea6'],
+['Marbre Noir Marquina','noir','Noir profond marqué de veines blanches. Poli, parfait pour cheminées, tables et salles de bain.','#161616','#E8E6E1','1552321554-5fefe8c9ef14'],
+['Marbre Noir Aziza','noir','Noir intense au veinage fin. Poli ou adouci, pour marches, seuils et revêtements de sol.','#1B1B1D','#8C8C92','1600121848594-d8644e57abab'],
+['Granit Noir Galaxy','granit','Granit noir parsemé de reflets dorés, très résistant à la chaleur et aux rayures. Idéal en cuisine.','#101012','#B08D44','1556912172-45b7abe8b7e1'],
+['Marbre Emperador Dark','noir','Brun chocolat profond aux veines crème. Poli, pour murs, vasques et escaliers de caractère.','#4A3426','#D8C3A5','1600585154340-be6161a56a0c'],
+['Travertin Naturel','granit','Pierre aux tons sable et pores naturels. Adouci ou brossé, pour dallages, murs et abords de piscine.','#D9C7A4','#B9A57F','1600566753190-17f0baa2a6c3'],
+['Plan de Travail Granit Sur-Mesure','granit','Découpe aux cotes exactes, chants polis, découpes d’évier et de plaque intégrées. Livraison possible.','#2A2A2C','#C5A059','1565538810643-b5bdb714032a']];
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
+let cur='all';
+function renderTabs(){tabs.innerHTML=TABS.map(([k,l])=>`<button role="tab" aria-selected="${k===cur}" data-k="${k}" class="px-5 py-2.5 text-sm font-medium border transition-colors ${k===cur?'bg-ink text-white border-ink':'border-black/20 hover:border-gold hover:text-gold2'}">${l}</button>`).join('')}
+function renderGrid(){
+  grid.innerHTML=P.filter(p=>cur==='all'||p[1]===cur).map(([n,c,d,b,v,i])=>`
+  <article class="card fade bg-alb border border-black/10 flex flex-col">
+    <div class="card-img relative aspect-[4/3] overflow-hidden" style="${M(b,v)}">${IMG(i,n,800)}
+      <span class="absolute top-3 left-3 bg-ink/85 text-gold text-xs px-3 py-1">${CAT[c]}</span>
+      <span class="absolute -bottom-0 left-4 translate-y-1/2 w-12 h-12 rounded-full border-2 border-alb shadow-md z-10" style="${M(b,v)}" aria-hidden="true"></span>
+    </div>
+    <div class="p-6 pt-9 flex flex-col flex-1">
+      <h3 class="font-serif text-2xl font-semibold text-ink leading-snug">${n}</h3>
+      <p class="mt-2 text-sm text-txt/75 leading-relaxed flex-1">${d}</p>
+      <p class="mt-4 font-serif italic text-lg text-gold2">Sur devis</p>
+      <a href="${WA('Bonjour One Marbre, je souhaite demander un devis pour : '+n)}" target="_blank" rel="noopener" class="mt-3 bg-gold hover:bg-gold2 text-ink text-sm font-semibold py-3 text-center transition-colors">Commander / Devis WhatsApp</a>
+    </div>
+  </article>`).join('');
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;renderTabs();renderGrid()});
+renderTabs();renderGrid();
+
+// Réalisations : marquee infini
+const G=[
+['Cuisine','Îlot et crédence en marbre','1556909114-f6e7ad7d3136','#F3EFE6','#C5A059'],
+['Escalier','Marches en marbre poli','1600566752355-35792bedcfea','#E4D3B3','#C9B68F'],
+['Salle de bain','Habillage et plan vasque','1552321554-5fefe8c9ef14','#161616','#E8E6E1'],
+['Salon','Dallage grand format','1618221195710-dd6b41faaea6','#EDEBE6','#A9ADB3'],
+['Cuisine','Plan de travail en granit','1484154218962-a197022b5858','#2A2A2C','#C5A059'],
+['Salon','Cheminée en marbre','1600607687939-ce8a6c25118c','#4A3426','#D8C3A5'],
+['Salle de bain','Douche et receveur en pierre','1584622650111-993a426fbf0a','#D9C7A4','#B9A57F'],
+['Escalier','Marches et contremarches','1513694203232-719a280e022f','#1B1B1D','#8C8C92']];
+const track=document.getElementById('track');
+const slide=([c,t,i,b,v])=>`<figure class="relative shrink-0 w-[260px] h-72 sm:w-[340px] sm:h-96 overflow-hidden" style="${M(b,v)}">${IMG(i,c+' : '+t,700)}
+  <figcaption class="absolute inset-x-0 bottom-0 p-4 pt-14 bg-gradient-to-t from-black/85 to-transparent"><span class="text-gold text-xs">${c}</span><span class="block font-serif text-xl leading-tight">${t}</span></figcaption></figure>`;
+track.innerHTML=G.map(slide).join('')+G.map(slide).join('');
+let x=0,boost=0,paused=false;
+const speed=matchMedia('(prefers-reduced-motion:reduce)').matches?0:.6;
+(function loop(){
+  if(!paused)x+=speed;
+  if(Math.abs(boost)>.5){const s=boost*.1;x+=s;boost-=s}
+  const half=track.scrollWidth/2||1;x=((x%half)+half)%half;
+  track.style.transform=`translate3d(${-x}px,0,0)`;
+  requestAnimationFrame(loop);
+})();
+const mq=document.getElementById('marquee');
+mq.addEventListener('pointerenter',()=>paused=true);
+mq.addEventListener('pointerleave',()=>paused=false);
+const step=()=>(innerWidth<640?276:356);
+['prev','prev2'].forEach(id=>document.getElementById(id).onclick=()=>boost-=step());
+['next','next2'].forEach(id=>document.getElementById(id).onclick=()=>boost+=step());
+
+// Pourquoi
+const W=[
+['Accompagnement personnalisé à Meknès','Un interlocuteur unique, du conseil sur place au devis détaillé, pour votre villa, votre cuisine ou votre projet professionnel.'],
+['Sélection rigoureuse des matériaux','Marbres et granits choisis bloc par bloc, importés ou locaux, pour la qualité du veinage et la tenue dans le temps.'],
+['Finitions soignées','Chants, angles et polissage contrôlés avec soin pour un rendu net et durable.'],
+['Respect des délais','Un devis clair, un planning annoncé et une livraison dans les délais convenus.']];
+document.getElementById('why').innerHTML=W.map(([t,d])=>`<div class="border-t border-gold pt-6"><h3 class="font-serif text-2xl font-semibold text-ink leading-snug">${t}</h3><p class="mt-3 text-sm text-txt/75 leading-relaxed">${d}</p></div>`).join('');
+
+// WhatsApp (liens génériques), menu mobile, année
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=WA(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.onclick=()=>{const o=menu.classList.toggle('hidden');burger.setAttribute('aria-expanded',String(!o))};
+menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.add('hidden');burger.setAttribute('aria-expanded','false')}});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
